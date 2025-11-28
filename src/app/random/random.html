@@ -1,0 +1,10 @@
+<div>
+  <p>Maksymalna liczba: {{ max }}</p>
+  <p>Wylosowana liczba: {{ value() }}</p>
+
+  <p [style.color]="color()">
+    {{ comment() }}
+  </p>
+
+  <button (click)="generate()">Generuj</button>
+</div>

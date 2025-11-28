@@ -231,6 +231,11 @@
         </defs>
       </svg>
       <h1>Hello, {{ title() }}</h1>
+      <p>{{ myText }}</p>
+      <app-random [max]="10"></app-random>
+      <app-random [max]="100"></app-random>
+
+      <app-list></app-list>
       <p>Congratulations! Your app is running. 🎉</p>
     </div>
     <div class="divider" role="separator" aria-label="Divider"></div>
